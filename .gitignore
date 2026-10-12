@@ -1,0 +1,22 @@
+# Python environment, caches, and build artifacts
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.egg-info/
+*.py[cod]
+build/
+dist/
+
+# Local simulation and tool output
+.ros2/
+logs/
+outputs/
+wandb/
+*.etli
+
+# External source checkout (the project's USD scenes are tracked separately)
+/doosan-robot2/
+
+# Generated editor configuration; .vscode has its own ignore rules
+pyrightconfig.json

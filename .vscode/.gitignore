@@ -1,0 +1,7 @@
+# Ignore local editor JSON and environment files, but keep shared templates.
+.python.env
+*.json
+!extensions.json
+!tasks.json
+!tools/launch.template.json
+!tools/settings.template.json
